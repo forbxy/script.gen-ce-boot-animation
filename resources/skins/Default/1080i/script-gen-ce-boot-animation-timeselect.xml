@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog" id="11000">
+    <defaultcontrol always="true">100</defaultcontrol>
+    <coordinates>
+        <left>460</left>
+        <top>290</top>
+        <width>1000</width>
+        <height>500</height>
+    </coordinates>
+    <controls>
+        <!-- 背景框 (使用 Kodi 内置禁用按钮作为背景色块) -->
+        <control type="button">
+            <left>0</left>
+            <top>0</top>
+            <width>1000</width>
+            <height>500</height>
+            <enable>false</enable>
+        </control>
+        
+        <!-- 标题 -->
+        <control type="label">
+            <left>20</left>
+            <top>30</top>
+            <width>960</width>
+            <height>40</height>
+            <align>center</align>
+            <font>font14_title</font>
+            <textcolor>white</textcolor>
+            <label>截取时间设置</label>
+        </control>
+        
+        <control type="label">
+            <left>20</left>
+            <top>80</top>
+            <width>960</width>
+            <height>30</height>
+            <align>center</align>
+            <font>font12</font>
+            <textcolor>grey</textcolor>
+            <label>请点击按钮呼出小键盘输入数值，完成后点击确认提取。</label>
+        </control>
+
+        <!-- 起始时间按钮 -->
+        <control type="button" id="100">
+            <left>200</left>
+            <top>150</top>
+            <width>600</width>
+            <height>60</height>
+            <align>center</align>
+            <font>font13</font>
+            <label>起始时间: $INFO[Window.Property(StartTime)] 秒</label>
+            <onup>201</onup>
+            <ondown>101</ondown>
+        </control>
+        
+        <!-- 截取时长按钮 -->
+        <control type="button" id="101">
+            <left>200</left>
+            <top>230</top>
+            <width>600</width>
+            <height>60</height>
+            <align>center</align>
+            <font>font13</font>
+            <label>截取时长: $INFO[Window.Property(Duration)] 秒</label>
+            <onup>100</onup>
+            <ondown>200</ondown>
+        </control>
+        
+        <!-- 确认提取按钮 -->
+        <control type="button" id="200">
+            <left>250</left>
+            <top>360</top>
+            <width>200</width>
+            <height>60</height>
+            <align>center</align>
+            <font>font13</font>
+            <label>确认提取</label>
+            <onup>101</onup>
+            <ondown>100</ondown>
+            <onleft>201</onleft>
+            <onright>201</onright>
+        </control>
+        
+        <!-- 取消按钮 -->
+        <control type="button" id="201">
+            <left>550</left>
+            <top>360</top>
+            <width>200</width>
+            <height>60</height>
+            <align>center</align>
+            <font>font13</font>
+            <label>取消</label>
+            <onup>101</onup>
+            <ondown>100</ondown>
+            <onleft>200</onleft>
+            <onright>200</onright>
+        </control>
+    </controls>
+</window>

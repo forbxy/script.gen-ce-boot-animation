@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="script.gen-ce-boot-animation" name="CoreELEC Boot Animation Generator" version="1.0.0" provider-name="forbxy">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+    </requires>
+    <extension point="xbmc.python.script" library="main.py">
+        <provides>executable</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Customize CoreELEC boot animation</summary>
+        <summary lang="zh_CN">自定义 CoreELEC 开机动画</summary>
+        <description lang="en_GB">Generate and deploy custom boot animations for CoreELEC using your own GIF, APNG, or Video files.</description>
+        <description lang="zh_CN">从GIF、APNG 或视频文件中提取片段，生成并部署为 CoreELEC 的开机加载动画。(仅支持本地路径)</description>
+        <platform>all</platform>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>

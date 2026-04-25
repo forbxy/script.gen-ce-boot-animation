@@ -1,0 +1,248 @@
+# Kodi Media Center language file
+# Addon Name: CoreELEC Boot Animation Generator
+# Addon id: script.gen-ce-boot-animation
+# Addon Provider: forbxy
+msgid ""
+msgstr ""
+"Project-Id-Version: script.gen-ce-boot-animation\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"PO-Revision-Date: 2026-04-25 00:00+0000\n"
+"Last-Translator: Kodi Translation Team\n"
+"Language-Team: English\n"
+"Language: en_GB\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# --- Main Menu ---
+msgctxt "#30001"
+msgid "Generate and deploy boot animation"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Remove current custom animation"
+msgstr ""
+
+msgctxt "#30003"
+msgid "CoreELEC Boot Animation Assistant"
+msgstr ""
+
+# --- Environment Check ---
+msgctxt "#30010"
+msgid "Environment Error"
+msgstr ""
+
+msgctxt "#30011"
+msgid "This addon can only be used on CoreELEC systems.\nCheck failed: /flash partition not found or not a Linux system."
+msgstr ""
+
+# --- FFmpeg Download ---
+msgctxt "#30020"
+msgid "Download Core Component"
+msgstr ""
+
+msgctxt "#30021"
+msgid "First run requires downloading the FFmpeg (Linux ARM64) static component.\nSize: ~50MB, downloaded via gh-proxy.org.\nStart download now?"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Downloading FFmpeg"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Connecting to gh-proxy.org"
+msgstr ""
+
+msgctxt "#30024"
+msgid "Downloading core component...\nProgress: {0}% ({1} MB total)\nSpeed depends on your network, please wait."
+msgstr ""
+
+msgctxt "#30025"
+msgid "Download cancelled by user."
+msgstr ""
+
+msgctxt "#30026"
+msgid "Download complete!\nConfiguring file permissions..."
+msgstr ""
+
+msgctxt "#30027"
+msgid "Download Failed"
+msgstr ""
+
+msgctxt "#30028"
+msgid "Fell back to system FFmpeg"
+msgstr ""
+
+msgctxt "#30029"
+msgid "FFmpeg download failed and not installed on system.\nError: {0}"
+msgstr ""
+
+# --- File Browser ---
+msgctxt "#30030"
+msgid "Select video or animation file (GIF/MP4/PNG etc.)"
+msgstr ""
+
+msgctxt "#30031"
+msgid "Network Path Not Supported"
+msgstr ""
+
+msgctxt "#30032"
+msgid "Only local paths are supported (e.g. /storage, USB drives).\nPlease copy the file locally via Kodi Settings → File Manager first."
+msgstr ""
+
+# --- Media Parse ---
+msgctxt "#30040"
+msgid "Error"
+msgstr ""
+
+msgctxt "#30041"
+msgid "Unable to parse media file.\nIs this a valid video or animation format?"
+msgstr ""
+
+# --- Scale / Background ---
+msgctxt "#30050"
+msgid "Image Size"
+msgstr ""
+
+msgctxt "#30051"
+msgid "Original size is {0}x{1}.\nKeep original ratio and center, or stretch to fill 1080p?"
+msgstr ""
+
+msgctxt "#30052"
+msgid "Stretch to 1080p"
+msgstr ""
+
+msgctxt "#30053"
+msgid "Keep original size"
+msgstr ""
+
+msgctxt "#30054"
+msgid "Background Color"
+msgstr ""
+
+msgctxt "#30055"
+msgid "You chose to keep original size.\nSelect background color for the blank area:"
+msgstr ""
+
+msgctxt "#30056"
+msgid "White"
+msgstr ""
+
+msgctxt "#30057"
+msgid "Black"
+msgstr ""
+
+# --- Time Select Dialog ---
+msgctxt "#30060"
+msgid "Enter start time (seconds)"
+msgstr ""
+
+msgctxt "#30061"
+msgid "Enter duration (seconds, max 5.0)"
+msgstr ""
+
+msgctxt "#30062"
+msgid "Duration Limited"
+msgstr ""
+
+msgctxt "#30063"
+msgid "Maximum duration is 5.0 seconds"
+msgstr ""
+
+# --- FPS Selection ---
+msgctxt "#30070"
+msgid "Frame Rate Selection"
+msgstr ""
+
+msgctxt "#30071"
+msgid "Output resolution exceeds 720p, select max frame rate:\n\n15fps: Recommended, smoother playback\n30fps: More fluid, but may stutter"
+msgstr ""
+
+msgctxt "#30072"
+msgid "30fps"
+msgstr ""
+
+msgctxt "#30073"
+msgid "15fps"
+msgstr ""
+
+# --- Processing ---
+msgctxt "#30080"
+msgid "Processing...\nExtracting frames with FFmpeg..."
+msgstr ""
+
+msgctxt "#30081"
+msgid "Processing...\nCalculating offsets and preparing deployment..."
+msgstr ""
+
+msgctxt "#30082"
+msgid "Processing...\nVerifying size and disk space..."
+msgstr ""
+
+msgctxt "#30083"
+msgid "Disk space check failed:\nAnimation size is {0:.1f} MB. After deployment, /flash will have less than 20MB free (available after cleanup: {1:.1f} MB).\nTo prevent system corruption, write was refused.\nTry reducing duration or clearing /flash space."
+msgstr ""
+
+msgctxt "#30084"
+msgid "Processing...\nSafety check passed. Mounting /flash and copying files..."
+msgstr ""
+
+msgctxt "#30085"
+msgid "Processing...\nDone!"
+msgstr ""
+
+msgctxt "#30086"
+msgid "No frames extracted! Format may be incompatible or start time exceeds video length.\nFFmpeg log: {0}"
+msgstr ""
+
+# --- Deploy Result ---
+msgctxt "#30090"
+msgid "Success"
+msgstr ""
+
+msgctxt "#30091"
+msgid "Custom boot animation deployed successfully!\nPlease reboot to see the effect."
+msgstr ""
+
+msgctxt "#30092"
+msgid "FFmpeg processing failed.\n{0}"
+msgstr ""
+
+msgctxt "#30093"
+msgid "An unknown error occurred: {0}"
+msgstr ""
+
+# --- Remove Animation ---
+msgctxt "#30100"
+msgid "Confirm Removal"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Are you sure you want to remove the custom boot animation and restore the system default?"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Custom boot animation removed successfully."
+msgstr ""
+
+msgctxt "#30103"
+msgid "Failed to remove files: {0}"
+msgstr ""
+
+# --- Static Image ---
+msgctxt "#30033"
+msgid "Picture Type"
+msgstr ""
+
+msgctxt "#30034"
+msgid "You selected a PNG file.\nIs it a static image or an animated APNG?"
+msgstr ""
+
+msgctxt "#30035"
+msgid "Static Image"
+msgstr ""
+
+msgctxt "#30036"
+msgid "Animated"
+msgstr ""

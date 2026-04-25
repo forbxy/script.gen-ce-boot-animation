@@ -1,0 +1,248 @@
+# Kodi Media Center language file
+# Addon Name: CoreELEC Boot Animation Generator
+# Addon id: script.gen-ce-boot-animation
+# Addon Provider: forbxy
+msgid ""
+msgstr ""
+"Project-Id-Version: script.gen-ce-boot-animation\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"PO-Revision-Date: 2026-04-25 00:00+0000\n"
+"Last-Translator: Kodi Translation Team\n"
+"Language-Team: Chinese (China)\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+# --- Main Menu ---
+msgctxt "#30001"
+msgid "Generate and deploy boot animation"
+msgstr "生成并部署开机动画"
+
+msgctxt "#30002"
+msgid "Remove current custom animation"
+msgstr "移除当前自定义动画"
+
+msgctxt "#30003"
+msgid "CoreELEC Boot Animation Assistant"
+msgstr "CoreELEC 开机动画助手"
+
+# --- Environment Check ---
+msgctxt "#30010"
+msgid "Environment Error"
+msgstr "环境错误"
+
+msgctxt "#30011"
+msgid "This addon can only be used on CoreELEC systems.\nCheck failed: /flash partition not found or not a Linux system."
+msgstr "此插件仅可在 CoreELEC 系统上使用。\n检测失败：未找到 /flash 分区或并非 Linux 系统。"
+
+# --- FFmpeg Download ---
+msgctxt "#30020"
+msgid "Download Core Component"
+msgstr "下载核心组件"
+
+msgctxt "#30021"
+msgid "First run requires downloading the FFmpeg (Linux ARM64) static component.\nSize: ~50MB, downloaded via gh-proxy.org.\nStart download now?"
+msgstr "初次运行需要下载 FFmpeg (Linux ARM64) 纯静态核心组件。\n大小约 50MB，文件将通过 gh-proxy.org 加速下载。\n是否现在开始下载？"
+
+msgctxt "#30022"
+msgid "Downloading FFmpeg"
+msgstr "下载 FFmpeg"
+
+msgctxt "#30023"
+msgid "Connecting to gh-proxy.org"
+msgstr "正在连接 gh-proxy.org"
+
+msgctxt "#30024"
+msgid "Downloading core component...\nProgress: {0}% ({1} MB total)\nSpeed depends on your network, please wait."
+msgstr "正在下载核心组件...\n进度: {0}% (共 {1} MB)\n速度取决于您的网络环境，请耐心等待。"
+
+msgctxt "#30025"
+msgid "Download cancelled by user."
+msgstr "用户取消了下载。"
+
+msgctxt "#30026"
+msgid "Download complete!\nConfiguring file permissions..."
+msgstr "下载完成！\n正在配置文件权限..."
+
+msgctxt "#30027"
+msgid "Download Failed"
+msgstr "下载失败"
+
+msgctxt "#30028"
+msgid "Fell back to system FFmpeg"
+msgstr "已回退到系统自带 ffmpeg"
+
+msgctxt "#30029"
+msgid "FFmpeg download failed and not installed on system.\nError: {0}"
+msgstr "FFmpeg 核心组件下载失败，且系统未安装。\n错误信息：{0}"
+
+# --- File Browser ---
+msgctxt "#30030"
+msgid "Select video or animation file (GIF/MP4/PNG etc.)"
+msgstr "选择视频或动图文件 (GIF/MP4/PNG等)"
+
+msgctxt "#30031"
+msgid "Network Path Not Supported"
+msgstr "不支持网络路径"
+
+msgctxt "#30032"
+msgid "Only local paths are supported (e.g. /storage, USB drives).\nPlease copy the file locally via Kodi Settings → File Manager first."
+msgstr "当前仅支持本地路径（如 /storage、U盘等）。\n请先通过 Kodi 设置 → 文件管理 将文件复制到本地后再试。"
+
+# --- Media Parse ---
+msgctxt "#30040"
+msgid "Error"
+msgstr "错误"
+
+msgctxt "#30041"
+msgid "Unable to parse media file.\nIs this a valid video or animation format?"
+msgstr "无法解析媒体文件。\n请确认它是一个有效的视频或动图格式？"
+
+# --- Scale / Background ---
+msgctxt "#30050"
+msgid "Image Size"
+msgstr "图片尺寸"
+
+msgctxt "#30051"
+msgid "Original size is {0}x{1}.\nKeep original ratio and center, or stretch to fill 1080p?"
+msgstr "原始尺寸为 {0}x{1}。\n您想保持原始比例并居中，还是拉伸铺满 1080p？"
+
+msgctxt "#30052"
+msgid "Stretch to 1080p"
+msgstr "拉伸至1080p"
+
+msgctxt "#30053"
+msgid "Keep original size"
+msgstr "保持原始大小"
+
+msgctxt "#30054"
+msgid "Background Color"
+msgstr "背景颜色"
+
+msgctxt "#30055"
+msgid "You chose to keep original size.\nSelect background color for the blank area:"
+msgstr "您选择了保持原始大小。\n请选择周围空白填充区域的背景颜色："
+
+msgctxt "#30056"
+msgid "White"
+msgstr "纯白背景"
+
+msgctxt "#30057"
+msgid "Black"
+msgstr "纯黑背景"
+
+# --- Time Select Dialog ---
+msgctxt "#30060"
+msgid "Enter start time (seconds)"
+msgstr "请输入截取的起始时间 (秒)"
+
+msgctxt "#30061"
+msgid "Enter duration (seconds, max 5.0)"
+msgstr "请输入截取时长 (秒，最大 5.0)"
+
+msgctxt "#30062"
+msgid "Duration Limited"
+msgstr "时长受限"
+
+msgctxt "#30063"
+msgid "Maximum duration is 5.0 seconds"
+msgstr "时长最大支持 5.0 秒"
+
+# --- FPS Selection ---
+msgctxt "#30070"
+msgid "Frame Rate Selection"
+msgstr "帧率选择"
+
+msgctxt "#30071"
+msgid "Output resolution exceeds 720p, select max frame rate:\n\n15fps: Recommended, smoother playback\n30fps: More fluid, but may stutter"
+msgstr "当前输出分辨率超过 720p，请选择帧率上限：\n\n15fps：推荐，播放更流畅\n30fps：更细腻，但可能会卡顿"
+
+msgctxt "#30072"
+msgid "30fps"
+msgstr "30fps"
+
+msgctxt "#30073"
+msgid "15fps"
+msgstr "15fps"
+
+# --- Processing ---
+msgctxt "#30080"
+msgid "Processing...\nExtracting frames with FFmpeg..."
+msgstr "处理中...\n正在调用 ffmpeg 提取画面..."
+
+msgctxt "#30081"
+msgid "Processing...\nCalculating offsets and preparing deployment..."
+msgstr "处理中...\n正在计算居中偏移量并准备部署..."
+
+msgctxt "#30082"
+msgid "Processing...\nVerifying size and disk space..."
+msgstr "处理中...\n正在进行体积与磁盘空间安全校验..."
+
+msgctxt "#30083"
+msgid "Disk space check failed:\nAnimation size is {0:.1f} MB. After deployment, /flash will have less than 20MB free (available after cleanup: {1:.1f} MB).\nTo prevent system corruption, write was refused.\nTry reducing duration or clearing /flash space."
+msgstr "磁盘空间不足中止拦截：\n生成的动画总体积为 {0:.1f} MB，部署后 /flash 剩余空间将不足 20MB 安全阈值（清理旧动画后可用 {1:.1f} MB）。\n为防止系统文件损坏，程序已拒绝写入。\n请尝试缩短动画时长或手动清理 /flash 空间。"
+
+msgctxt "#30084"
+msgid "Processing...\nSafety check passed. Mounting /flash and copying files..."
+msgstr "处理中...\n安全校验通过。正在挂载 /flash 读写权限并复制文件..."
+
+msgctxt "#30085"
+msgid "Processing...\nDone!"
+msgstr "处理中...\n完成！"
+
+msgctxt "#30086"
+msgid "No frames extracted! Format may be incompatible or start time exceeds video length.\nFFmpeg log: {0}"
+msgstr "未能提取到任何视频帧！可能是格式不兼容或起始时间超出视频长度。\nffmpeg日志: {0}"
+
+# --- Deploy Result ---
+msgctxt "#30090"
+msgid "Success"
+msgstr "成功"
+
+msgctxt "#30091"
+msgid "Custom boot animation deployed successfully!\nPlease reboot to see the effect."
+msgstr "自定义开机动画已成功部署！\n请重启设备查看效果。"
+
+msgctxt "#30092"
+msgid "FFmpeg processing failed.\n{0}"
+msgstr "ffmpeg 处理文件失败。\n{0}"
+
+msgctxt "#30093"
+msgid "An unknown error occurred: {0}"
+msgstr "发生未知错误: {0}"
+
+# --- Remove Animation ---
+msgctxt "#30100"
+msgid "Confirm Removal"
+msgstr "确认移除"
+
+msgctxt "#30101"
+msgid "Are you sure you want to remove the custom boot animation and restore the system default?"
+msgstr "您确定要移除当前的自定义开机动画并恢复系统默认吗？"
+
+msgctxt "#30102"
+msgid "Custom boot animation removed successfully."
+msgstr "自定义开机动画已成功移除。"
+
+msgctxt "#30103"
+msgid "Failed to remove files: {0}"
+msgstr "移除文件失败: {0}"
+
+# --- Static Image ---
+msgctxt "#30033"
+msgid "Picture Type"
+msgstr "图片类型"
+
+msgctxt "#30034"
+msgid "You selected a PNG file.\nIs it a static image or an animated APNG?"
+msgstr "您选择了一张 PNG 图片。\n请问它是一张静态图片，还是动态动图？"
+
+msgctxt "#30035"
+msgid "Static Image"
+msgstr "静态图片"
+
+msgctxt "#30036"
+msgid "Animated"
+msgstr "动态动图"
